@@ -1,0 +1,30 @@
+<!DOCTYPE html> <!-- Declares the document type and version of HTML being used -->
+<html lang="en"> <!-- Starts the HTML document and specifies English language -->
+
+<head>
+    <meta charset="UTF-8"> <!-- Defines the character encoding for the document as UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Ensures the page is responsive on mobile devices -->
+    <title>UV Index</title> <!-- Sets the title of the web page that appears in the browser tab -->
+    <link rel="stylesheet" href="../styles.css"> <!-- Links the external CSS file for styling the page -->
+</head>
+
+<body id="uv-index"> <!-- Body of the page with an ID of "uv-index" -->
+
+    <!-- Header section displaying the main title -->
+    <header>
+        <h1>UV Index</h1> <!-- Main heading of the page -->
+    </header>
+    
+    <!-- Main content section to display the current UV index -->
+    <main>
+        <p>Current UV Index: <span id="uv-index-data">--</span></p> <!-- Placeholder text for the UV index (will be dynamically updated) -->
+        
+        <!-- Icon representing the sun (☀️) -->
+        <div class="icon">☀️</div> 
+    </main>
+
+    <!-- Link to the external JavaScript file that handles interactions and dynamic behavior -->
+    <script src="../script.js"></script>
+</body>
+
+</html>

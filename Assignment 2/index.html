@@ -1,0 +1,43 @@
+<!DOCTYPE html> <!-- Declares the document type and version of HTML being used -->
+<html lang="en"> <!-- Starts the HTML document and specifies English language -->
+
+<head>
+    <meta charset="UTF-8"> <!-- Defines the character encoding for the document as UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Ensures the page is responsive on mobile devices -->
+    <title>Weather Forecast</title> <!-- Sets the title of the web page that appears in the browser tab -->
+    <link rel="stylesheet" href="styles.css"> <!-- Links the external CSS file for styling the page -->
+</head>
+
+<body id="index"> <!-- Body of the page with an ID of "index" -->
+
+    <!-- Header section displaying the main title -->
+    <header>
+        <h1>Weather Forecast</h1> <!-- Main heading of the page -->
+    </header>
+
+    <!-- Navigation menu with links to different weather pages -->
+    <nav>
+        <ul>
+            <!-- Each list item is a link to a different weather information page -->
+            <li><a href="HTML-Files/temperature.html">Temperature</a></li>
+            <li><a href="HTML-Files/humidity.html">Humidity</a></li>
+            <li><a href="HTML-Files/UV-Index.html">UV Index</a></li>
+            <li><a href="HTML-Files/Wind-Speed.html">Wind Speed</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main content section where the user can search for weather by city -->
+    <main>
+        <div class="search-container">
+            <!-- Input field for the user to type the city name -->
+            <input type="text" id="city-input" placeholder="Enter City Name">
+            <!-- Button to trigger the weather search -->
+            <button id="search-button">Get Weather</button>
+        </div>
+    </main>
+
+    <!-- Link to the external JavaScript file that handles interactions and logic -->
+    <script src="script.js"></script>
+</body>
+
+</html>

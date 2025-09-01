@@ -1,0 +1,49 @@
+<!DOCTYPE html> <!-- Declares the document type as HTML5 -->
+<html> <!-- Starts the HTML document -->
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Ensures proper scaling on different devices (responsive design) -->
+    <title>PomoFocus Timer</title> <!-- Sets the title of the page -->
+    <link rel="stylesheet" href="styles.css"> <!-- Links the external CSS file to style the page -->
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav> <!-- Starts the navigation bar -->
+        <ul> <!-- Unordered list for the navigation items -->
+            <li><a>Home</a></li> <!-- Home link (currently not functional, placeholder link) -->
+            <li><a>About</a></li> <!-- About link (currently not functional, placeholder link) -->
+            <li><a>Settings</a></li> <!-- Settings link (currently not functional, placeholder link) -->
+        </ul>
+    </nav>
+
+    <h1>Pomofocus</h1> <!-- Displays the main heading of the page (Pomofocus) -->
+
+    <!-- Container for the Apple and Buttons -->
+    <div class="container"> <!-- Starts a container div for centering content -->
+
+        <!-- SVG code for the apple image -->
+        <svg height="400" width="400" xmlns="http://www.w3.org/2000/svg">
+            <!-- Stem of the apple (green rectangle) -->
+            <rect width="40" height="80" x="180" y="45" fill="green" />
+            
+            <!-- Apple itself (red circle) -->
+            <circle r="120" cx="200" cy="200" fill="red" />
+
+            <!-- Timer Text (initial time displayed) -->++++++++++++++++++++++++
+            <text id="timer" x="200" y="200" font-size="24" text-anchor="middle" fill="white" dy="5">
+                25:00 <!-- Initial time (25 minutes) shown in the center of the apple -->
+            </text>
+        </svg>
+
+        <!-- Buttons below the apple -->
+        <div class="buttons">
+            <button id="start">Start</button> <!-- Start button to begin the timer -->
+            <button id="stop">Stop</button> <!-- Stop button to reset the timer -->
+            <button id="pause">Pause</button> <!-- Pause button to pause the timer -->
+        </div>
+    </div>
+
+    <!-- Link to external JavaScript file -->
+    <script src="script.js"></script> <!-- Links the JavaScript file that controls the timer functionality -->
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html> <!-- Declares the document type and version of HTML being used -->
+<html lang="en"> <!-- Starts the HTML document and specifies English language -->
+
+<head>
+    <meta charset="UTF-8"> <!-- Defines the character encoding for the document as UTF-8 -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Ensures the page is responsive on mobile devices -->
+    <title>Temperature</title> <!-- Sets the title of the web page that appears in the browser tab -->
+    <link rel="stylesheet" href="../styles.css"> <!-- Links the external CSS file for styling the page -->
+</head>
+
+<body id="temperature"> <!-- Body of the page with an ID of "temperature" -->
+
+    <!-- Header section displaying the main title -->
+    <header>
+        <h1>Temperature</h1> <!-- Main heading of the page -->
+    </header>
+
+    <!-- Main content section to display current temperature and change the unit -->
+    <main>
+        <p>Current Temperature: <span id="temperature-data">--</span></p> <!-- Placeholder text to show temperature (will be updated dynamically) -->
+        
+        <!-- Button to toggle between Celsius and Fahrenheit -->
+        <button id="toggle-temp">Change to °F</button> 
+
+        <!-- Icon representing temperature (thermometer) -->
+        <div class="icon">🌡️</div> 
+    </main>
+
+    <!-- Link to the external JavaScript file that handles interactions and logic -->
+    <script src="../script.js"></script>
+</body>
+
+</html>

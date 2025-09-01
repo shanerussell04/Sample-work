@@ -1,0 +1,39 @@
+{
+    "cities": [
+        {
+            "name": "Dublin",
+            "temperature": 15,
+            "humidity": 80,
+            "uvIndex": 3,
+            "windSpeed": 12
+        },
+        {
+            "name": "London",
+            "temperature": 18,
+            "humidity": 70,
+            "uvIndex": 4,
+            "windSpeed": 8
+        },
+        {
+            "name": "New York",
+            "temperature": 22,
+            "humidity": 65,
+            "uvIndex": 6,
+            "windSpeed": 15
+        },
+        {
+            "name": "Los Angeles",
+            "temperature": 30,
+            "humidity": 50,
+            "uvIndex": 8,
+            "windSpeed": 5
+        },
+        {
+            "name": "Tokyo",
+            "temperature": 20,
+            "humidity": 75,
+            "uvIndex": 5,
+            "windSpeed": 10
+        }
+    ]
+}
